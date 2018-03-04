@@ -1,25 +1,29 @@
 1.Extract the following web URL text using BeautifulSoup https://en.wikipedia.org/wiki/Python_(programming_language)
 
 
-![](https://github.com/ratnavalli24/python_icp7/blob/master/documentation/ICE-7.1.PNG)
+![](https://github.com/ratnavalli24/python_icp7/blob/master/documentation/1.PNG)
 
-![](https://github.com/ratnavalli24/python_icp7/blob/master/documentation/ice7_2_leminizationtxt.py)
+Tokenization and stemming:
 
-![](https://github.com/ratnavalli24/python_icp7/blob/master/documentation/ice7_2_namedentitytxt.py)
+![](https://github.com/ratnavalli24/python_icp7/blob/master/documentation/2.PNG)
 
-![](https://github.com/ratnavalli24/python_icp7/blob/master/documentation/ice7_2_postxt.py)
+POS 
 
-![](https://github.com/ratnavalli24/python_icp7/blob/master/documentation/ice7_2_token_stemtxt.py)
+![](https://github.com/ratnavalli24/python_icp7/blob/master/documentation/3.PNG)
 
-![](https://github.com/ratnavalli24/python_icp7/blob/master/documentation/ice7_2_trigramtxt.py)
+Lemmatization
 
-![](https://github.com/ratnavalli24/python_icp7/blob/master/documentation/ice_7.2.PNG)
+![](https://github.com/ratnavalli24/python_icp7/blob/master/documentation/4.PNG)
 
-![](https://github.com/ratnavalli24/python_icp7/blob/master/documentation/ice_7.3POS.PNG)
+Trigram
 
-![](https://github.com/ratnavalli24/python_icp7/blob/master/documentation/ice_7.3TRIGRAM.PNG)
+![](https://github.com/ratnavalli24/python_icp7/blob/master/documentation/5.PNG)
 
-![](https://github.com/ratnavalli24/python_icp7/blob/master/documentation/ice_7input.txt)
+Named Entity Recognition
+
+![](https://github.com/ratnavalli24/python_icp7/blob/master/documentation/6.PNG)
+
+
 
 
 
